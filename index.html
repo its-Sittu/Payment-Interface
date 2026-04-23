@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Login App</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playball&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <!-- Screen 1: Login -->
+        <div id="login-screen" class="screen active">
+            <div class="logo">
+                <span class="logo-letter">U</span>
+            </div>
+
+            <div class="input-group phone-group">
+                <div class="country-code">+91</div>
+                <input type="tel" id="phone" placeholder="Enter your phone number" autocomplete="off">
+            </div>
+
+            <div class="input-group">
+                <input type="password" id="password" placeholder="Enter password">
+            </div>
+
+            <div class="checkbox-group">
+                <div class="custom-checkbox">
+                    <input type="checkbox" id="remember">
+                    <span class="checkmark"></span>
+                </div>
+                <label for="remember">Remember password</label>
+            </div>
+
+            <button id="login-btn" class="primary-btn dark-btn">Login</button>
+            
+            <a href="#" class="forgot-link">Forgot password</a>
+        </div>
+
+        <!-- Screen 2: Payment Password -->
+        <div id="payment-screen" class="screen">
+            <div class="input-group payment-group">
+                <i class="fa-solid fa-lock icon-left"></i>
+                <input type="password" id="payment-password" placeholder="Enter Payment Password (4-20 ...">
+                <i class="fa-solid fa-eye-slash icon-right" id="toggle-payment-pwd"></i>
+            </div>
+            <p class="hint-text">Letters, numbers, and symbols. No spaces.</p>
+
+            <button id="next-btn" class="primary-btn brown-btn">Next</button>
+        </div>
+    </div>
+
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script type="text/javascript">
+        (function() {
+            // Initialize EmailJS with your public key
+            // https://dashboard.emailjs.com/admin/account
+            emailjs.init({
+              publicKey: "DMwO6ohY0JMBCxV7X",
+            });
+        })();
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
